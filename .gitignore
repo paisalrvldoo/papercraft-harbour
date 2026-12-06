@@ -2,3 +2,4 @@ frames/
 renders/
 *.log
 __pycache__/
+*.mp4
