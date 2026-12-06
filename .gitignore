@@ -1,0 +1,4 @@
+frames/
+renders/
+*.log
+__pycache__/
